@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "basicsurveyform",
+  "routes": [
+    { "src": "/", "dest": "/survey.html" }
+  ]
+}
